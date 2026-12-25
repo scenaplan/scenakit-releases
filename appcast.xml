@@ -4,18 +4,5 @@
     <title>ScenaKit Updates</title>
     <description>ScenaKit release updates</description>
     <language>en</language>
-    <item>
-      <title>ScenaKit v1.0.0</title>
-      <description><![CDATA[<ul><li>First public release of ScenaKit.</li></ul>]]></description>
-      <sparkle:version>1.0.0</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <pubDate>Fri, 25 Dec 2026 11:33:00 +0000</pubDate>
-      <enclosure
-        url="https://github.com/scenaplan/scenakit-releases/releases/download/v1.0.0/ScenaKit-v1.0.0.dmg"
-        sparkle:edSignature="D+1Uo2B0jfAPZ+t0IpuD4LZlF0XXOHiYXBzTTBtx7MTRZ4+dhnKv4dBPsCpQX+T7vgC95rSJgOVwZ5T8gj5ZDw=="
-        length="9271145"
-        type="application/octet-stream" />
-    </item>
   </channel>
 </rss>
